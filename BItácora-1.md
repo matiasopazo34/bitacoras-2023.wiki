@@ -1,4 +1,3 @@
-# Bitácora 1
 ## Actividades:
 En las actividades que se realizaron durante la joranada, primero tuvimos la noticia de la semana la cual
 proponía un dilema ético en torno a los vehículos autónomos. Luego de eso se nos expuso qué era la robótica
