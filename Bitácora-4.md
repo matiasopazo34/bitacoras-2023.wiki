@@ -5,7 +5,7 @@ Luego de ello procedimos al desafío de la jornada, en este caso lograr que la c
 Ya modificando el código, nos dirigimos al cv_template para ver la información acerca de la cámara. En este caso, lo primero que hicimos fue suscribirnos al tópico de /camera/raw y crear un publisher el cual lo llamamos /ojo_Mcqueen, luego de eso procedimos a realizar las demás funciones. En un principio el código no nos arrojaba ningúna imagen de ningún tipo, por lo cual estuvimos entendiendo el template, hasta que vimos que el fallo estaba en la imágen que queriamos publicar, ya que no había nada en este campo. Luego de eso, procedimos a realizar un filtro, lo probamos sin embargo en el publisher de la cámara no se reconocía nada, aquí terminó la clase por lo que no pudimos seguir avanzando.
 
 Por la misma razón, acordamos con mi grupo reunirnos al día siguiente en el fablab para terminar lo que no pudimos realizar. En este caso, ya sabíamos manipular la imagen de salida del publisher, por lo que sólo publicamos la máscara para comprobar si estaba bien, ```python
-# Publicar imagen final
+   #Publicar imagen final
 		msg = bridge.cv2_to_imgmsg(image_out, "bgr8") #imágen de la máscara
 		self.pub_img.publish(msg)
 ``` 
