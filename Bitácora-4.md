@@ -16,9 +16,9 @@ Primero nos ocurrió que seguía todo exactamente igual y no entendíamos por qu
 En este caso definimos ciertas coordenadas para trabajar, primero la coordenada "y" estaba invertida, por lo que tuvimos que hacerla negativa, después de ello, nos dimos cuenta que el rectángulo si bien se ponía sobre un pato, este se colocaba en una esquina, por lo que no encerraba al pato cómo se pretendía, para ello tuvimos que sumar y/o restar las coordenadas divididas en dos, con tal de que el rectángulo se centre en el pato, de manera que el código quedó de la siguiente manera:
 
 ```python
-                     if AREA>10: 
-			x,y,w,h = cv2.boundingRect(cnt)
-			cv2.rectangle(image, (x+x/2,-y-y/2), (w,h), (0,0,255), 2)
+                if AREA>10: 
+		 x,y,w,h = cv2.boundingRect(cnt)
+		 cv2.rectangle(image, (x+x/2,-y-y/2), (w,h), (0,0,255), 2)
 ```
 
 
