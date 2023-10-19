@@ -1,0 +1,13 @@
+Primero, ya se finalizaron todas las capacitaciones por ende esta jornada fue la primera en empezar a trabajar en el proyecto.
+
+En primer lugar vimos la noticia la cual trató de robots de asistencia para adultos mayores y sus correspondientes dilemas éticos, por ejemplo, vimos si verdaderamente un robot puede asegurar un buen cuidado y si es correcto para usar con adultos mayores, los cuales necesitan una atención más humana.
+
+Luego empezando con el proyecto primero se vió la carta gantt y realizamos correciones con nuestro tutor para que sea más clara y específica, una vez la carta gantt fue hecha preparamos los computadores con todos los requerimientos para manipular el duckietesla, por esto instalamos el duckietown shell, y previamente ya habiamos instalado las demás dependencias como docker u otras. 
+
+Una vez instaladas las dependencias, al correr los comandos de dts, estos arrojaban errores de permisos denegados, pudimos notar que este error se debia a los permisos de super-usuario y sus conflictos con docker. Para solucionar esto tuvimos que configurar docker tal que este no necesitara correr con sudo para funcionar correctamente, una vez hecho esto y dándole los permisos correspondientes fue posible ejecutar los comandos de dts. Con esto pudimos lograr controlar al robot, visualizar su cámara y controlar sus entornos usando dts, además estuvimos revisando la documentación del duckietesla en duckietown.org para saber exáctamente qué hacer.
+
+Por último creamos los paquetes y archivos necesarios para ejecutar un detector de patos previamente hecho en las capacitaciones. Primero creamos el workspace, y luego los respectivos paquetes para usar, aquí insertamos nuestro código previamente hecho para el detector de patos, en este caso era necesario modificar los tópicos dentro del publisher y suscriber, ya que estos cambiaron por el cambio del duckiebot.
+
+Aquí surgió un error de identacion dentro del template el cual lamentablemente por el tiempo no alcanzamos a corregir, por otra parte no manejamos docker al 100% por lo que hicimos un backup de todos los archivos que creamos y modificamos, para que en la próxima sesión podamos terminar todo bien y subirlo a una imagen de docker para guardarlo.
+
+Finalmente, guardamos todo y cerramos el duckiebot para que en la próxima capacitación terminemos de implementar el detector de patos y así empezar a construir los scripts de nuestro proyecto para la recolección de imágenes y datos de entrenamiento para la IA.
